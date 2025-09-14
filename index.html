@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile Page</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://kit.fontawesome.com/97f703eeb2.js" crossorigin="anonymous"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- NAVIGATION -->
+    <nav>
+        <div class="left">
+            <a href="/">Sinthuyan</a>
+        </div>
+        <div class="right">
+            <a href="http//github.com/firefly-type-iv">
+                <i class="fa-brands fa-github"></i>
+                <span>Github</span>
+            </a>
+            <a href="http://www.linkedin.com/in/sinthuyan/">
+                <i class="fa-brands fa-linkedin"></i>
+                <span>Linkedin</span>
+            </a>
+            <a href="mailto:sinthuk10@gmail.com">
+                <i class="fa-solid fa-envelope"></i>
+                <span>Email</span>
+            </a>
+        </div>
+    </nav>
+
+    <main>
+        <!-- SECTION 1: HERO -->
+        <section class="hero-section">
+            <div class="text">
+                <h2>Hi, i'm Sinthuyan</h2>
+                <h3>Software Developer</h3>
+                <p>I am a software developer with 1+ years experience. I bring a deep understanding of programming languages, operating systems. Currently working towards acquiring a cloud engineering certificate.</p>
+                <div class="links">
+                    <a href="#skills">
+                        <i class="fa-solid fa-code"></i>
+                        <span>Skills</span>    
+                    </a>
+                    <a href="#projects">
+                        <i class="fa-solid fa-comments"></i>
+                        <span>Projects</span>    
+                    </a>
+                    <a href="#contact">
+                        <i class="fa-solid fa-folder"></i>
+                        <span>Contact</span>    
+                    </a>
+                </div>
+            </div>
+            <div class="headshot">
+                <img src="images/sinthuyan-headshot.webp" alt="Sinthuyan's Headshot">
+            </div>
+        </section>
+
+        <!-- SECTION 2: SKILLS -->
+        <section id="skills" class="skills-section">
+            <h2>Skills</h2>
+            <div class="text">
+                <p>My experience is centered on the JavaScript ecosystem, where I specialize in creating dynamic and responsive user interfaces with React. On the backend, I leverage Node.js to build robust, scalable server-side applications and APIs. I thrive on solving complex problems and am always eager to learn new things.</p>
+            </div>
+
+            <div class="cells">
+                <div class="cell">
+                    <img src="images/html-logo.webp" alt="html logo">
+                    <span>HTML</span>
+                </div>
+                <div class="cell">
+                    <img src="images/css-logo.webp" alt="css logo">
+                    <span>CSS</span>
+                </div>
+                <div class="cell">
+                    <img src="images/php.webp" alt="php logo">
+                    <span>PHP</span>
+                </div>
+                <div class="cell">
+                    <img src="images/javascript-logo.webp" alt="javascript logo">
+                    <span>JavaScript</span>
+                </div>
+                <div class="cell">
+                    <img src="images/react-logo.webp" alt="react logo">
+                    <span>React</span>
+                </div>
+        </section>
+
+        <!-- SECTION 3: PROJECTS -->
+        <section id="projects" class="projects-section">
+            <h2>Projects</h2>
+            <div class="group">
+                <div class="project-details">
+                    <img src="images/portfolio-screenshot.webp" alt="Project 1 Screenshot">
+                    <p>Portfolio v1</p>
+                    <p>HTML | CSS</p>
+                </div>
+                <div class="text">
+                    <h3>What I learned</h3>
+                    "I learned how to use flexbox to create a responsive layout. This project allowed to experiment with clamping and rem units to make the design adaptable to different screen sizes. I also learned how to optimise images for the web by converting them to WebP format."
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 4: CONTACT -->
+        <section id="contact" class="contact-section">
+            <h2>Contact</h2>
+            <div class="group">
+
+                <div class="text">
+                    Have a project in mind or just want to say hello? I'd love to hear from you.
+                    <p>Feel free to send me a message!</p>
+                    <div class="links">
+                        <a href="http//github.com/firefly-type-iv">
+                            <i class="fa-brands fa-github"></i>
+                            <span>Github</span>
+                        </a>
+                        <a href="http://www.linkedin.com/in/sinthuyan/">
+                            <i class="fa-brands fa-linkedin"></i>
+                            <span>Linkedin</span>
+                        </a>
+                        <a href="mailto:sinthuk10@gmail.com">
+                            <i class="fa-solid fa-envelope"></i>
+                            <span>Email</span>
+                        </a>
+                    </div>
+                </div>
+                <form action="POST">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" required>
+                    
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+                    
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" cols="30" rows="10"></textarea>
+
+                    <button type="submit">Send Message</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <a href="https://www.flaticon.com/free-icons/php" title="php icons">Php icons created by Freepik - Flaticon</a>
+    </footer>
+</body>
+</html>
